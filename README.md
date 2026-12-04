@@ -10,15 +10,15 @@
 
 **核心能力**
 
-- 四种可选风格：Capsule胶囊风、BlockFrame新粗野主义、Tech Glass科技风、Minimal Bar信息条风。
+- 五种可选风格：Capsule胶囊风、BlockFrame新粗野主义、Tech Glass科技风、Minimal Bar信息条风、Scrapbook紫色手账剪贴。
 - 横屏默认放在左上方，竖屏优先上方安全区；按实拍镜头避开人物、头发、手势和字幕。
 - 按语义配相关工具Logo、动作图标和流程/对比图。没有核实的Logo时明确使用通用图标，不伪造品牌标志。
-- 每分钟约15组动效，至少2组重点PPT卡；长视频按时长计算，重点卡计入总数。
-- 比较四种风格时，用同样4段内容各做4张，共16张，方便选出适合本条视频的风格。
+- 按语义和阅读时间安排密度，3—8秒仅作视觉变化参考；不设固定卡数，卡内揭示也算变化。
+- 比较五种风格时，用同样4段内容各做4张，共20张，方便选出适合本条视频的风格。
 
 **工作流**
 
-检查视频与字幕 → 确定风格或生成四风格对比 → 语义分割与动效表 → 静态实拍预览审核 → 制作动画 → 验证透明通道与遮挡 → 桌面交付。
+检查视频与字幕 → 确定风格或生成五风格对比 → 语义分割与动效表 → 静态实拍预览审核 → 制作动画 → 验证透明通道与遮挡 → 桌面交付。
 
 文案、位置和风格未经审核，不直接制作最终视频。透明MOV通常为ProRes4444、无音轨，从00:00对齐原视频；旧版本保留。
 
@@ -27,7 +27,7 @@
 ```text
 用夏哥口播Skill处理这个文件夹里的视频和字幕。
 这是横屏视频，卡片放在左上方，注意不要挡住人和字幕。
-先选4段内容，四种风格每种各做4张让我比较。
+先选4段内容，五种风格每种各做4张让我比较。
 选好风格后，生成带语义图标和重点PPT卡的全量静态预览。
 等我审核后再制作透明MOV，保存到桌面。
 ```
@@ -38,11 +38,11 @@
 
 Turn talking-head footage, SRT subtitles, or scripts into a semantic motion plan, reviewable static composites, and an approved animation or transparent video overlay. Both portrait and landscape are supported; landscape cards default to the upper-left, subject to actual footage safety checks.
 
-Choose from Capsule, BlockFrame, Tech Glass, and Minimal Bar. Add verified tool logos, semantic icons, and explanatory diagrams rather than relying solely on text. Plan about 15 scenes per minute, including at least two structured PPT cards per minute, with duration-based rounding.
+Choose from Capsule, BlockFrame, Tech Glass, Minimal Bar, and Scrapbook. Add verified tool logos, semantic icons, and explanatory diagrams rather than relying solely on text. Plan by semantic meaning and reading time; 3–8 seconds is a flexible visual-change reference, not a scene quota.
 
 **Workflow:** inspect footage and subtitles → choose or compare styles → segment meaning and plan motion → approve real-frame static previews → animate → validate alpha and placement → deliver to Desktop without overwriting prior versions.
 
-For a style comparison, use the same four excerpts across all four styles: 16 previews. Final animation waits for approval. See the English guide below for installation, usage, requirements, and examples.
+For a style comparison, use the same four excerpts across all five styles: 20 previews. Final animation waits for approval. See the English guide below for installation, usage, requirements, and examples.
 
 A Codex skill that turns Chinese scripts, SRT subtitles, and talking-head videos into reviewable video packaging systems.
 
@@ -57,9 +57,11 @@ Most video motion work fails in one of two places:
 
 This skill puts the review gate before production and keeps the presenter at the center of the layout.
 
-## Four Visual Styles
+## Five Visual Styles
 
-![Four video packaging styles](assets/style-overview.png)
+The overview below shows the original four styles; Scrapbook is described in the updated style guide.
+
+![Original four video packaging styles](assets/style-overview.png)
 
 | Style | Character | Best for |
 | --- | --- | --- |
@@ -67,6 +69,7 @@ This skill puts the review gate before production and keeps the presenter at the
 | `2` BlockFrame 新粗野主义 | Thick black borders, hard shadows, saturated poster blocks | Strong opinions, hot topics, high-energy listicles |
 | `3` Tech Glass / Workflow HUD | Dark glass panels, process nodes, cyan and orange signals | AI agents, automation, software, product demos |
 | `4` Minimal Bar 信息条风 | Restrained translucent bars and compact labels | Talking-head tutorials and interviews where the person stays dominant |
+| `5` Scrapbook 紫色手账剪贴 | Purple paper, cream torn edges, white-edged stickers and hand-drawn arrows | Knowledge explainers and visual step-by-step guides |
 
 ### Capsule
 
@@ -84,6 +87,14 @@ This skill puts the review gate before production and keeps the presenter at the
 
 ![Minimal Bar style](assets/style-minimal-bar.png)
 
+## Unified-background dual windows — all five styles
+
+Place semantic demonstrations above a scaled, complete portrait source-video window. One continuous background spans the whole canvas; preserve the original presenter, source background and subtitles. Use cream for Capsule, warm white for BlockFrame, midnight blue for Tech Glass, pale warm gray for Minimal Bar and purple paper for Scrapbook.
+
+See the [dual-window workflow](references/unified-dual-window.md) and [alpha MOV troubleshooting](references/alpha-delivery.md). Validate a 10–20 second animation segment, including a transition, after real-frame layout review. Static design approval does not establish animation quality. Honor existing full-production authorization; after quality complaints, review a repaired short segment first.
+
+Deliver a full composite MP4 with original audio, separate demonstration media, shared background and editable project. Alpha MOV is optional for transparent modules; distinguish decoded alpha validation from actual editor-import testing.
+
 ## Workflow
 
 ```text
@@ -93,13 +104,13 @@ Script / SRT / video
 Inspect orientation, duration, subtitles, and face boundary
         |
         v
-Choose one of four visual styles
+Choose one of five visual styles
         |
         v
 Semantic segmentation and motion table
         |
         v
-Duration-based static frames for review (about 15 scenes/minute)
+Duration-based static frames for review (semantic pacing)
         |
         v
 User approves or requests revisions
@@ -108,15 +119,15 @@ User approves or requests revisions
 HyperFrames animation or transparent MOV overlay
 ```
 
-The skill does not silently choose a style. If a new task does not specify one, it presents the four options and waits.
+The skill does not silently choose a style. If a new task does not specify one, it presents the five options and waits.
 
 ## Landscape, Icons, and Structured Cards
 
 Landscape talking-head graphics default to the **upper-left**, with placement checked against the actual presenter, gestures, subtitles, and screen content. Layouts are recomposed for landscape, not simply scaled down from portrait cards.
 
-- Plan about 15 distinct scenes per minute, including at least `ceil(duration_seconds / 30)` structured PPT cards.
+- Plan by semantic meaning and reading time; do not enforce a fixed scene or structured-card quota.
 - Pair tool names with verified logos when available; use semantic icons for actions and diagrams for relationships. Generic icons are never presented as official logos.
-- When comparing styles, reuse four excerpts across all four styles: **16 real-video composites**, with identical copy and source frames.
+- When comparing styles, reuse four excerpts across all five styles: **20 real-video composites**, with identical copy and source frames.
 - Review static copy and layout first; animate only after approval. Deliver a transparent MOV on the Desktop, preserving previous versions.
 
 ![Landscape comparison: three-part workspace](assets/landscape/comparison-02.jpg)
@@ -126,7 +137,7 @@ Landscape talking-head graphics default to the **upper-left**, with placement ch
 ```text
 Use xiage-koubo-video-packaging with this landscape video and SRT.
 Place cards in the upper-left, keeping the presenter and subtitles clear.
-First compare four excerpts in each of the four styles (16 previews).
+First compare four excerpts in each of the five styles (20 previews).
 After I choose, create the full motion table and static previews with
 semantic icons, verified logos where relevant, and structured PPT cards.
 Wait for approval before exporting the transparent MOV.
@@ -223,3 +234,4 @@ This skill focuses on Chinese talking-head and creator-education videos. It is e
 ## License
 
 [MIT](LICENSE) for the skill code and documentation. See [landscape asset notes](assets/landscape/README.md#asset-notes--素材说明) for creator imagery and third-party icon attribution.
+

@@ -1,6 +1,6 @@
 # Video Packaging Style Options
 
-Use one style per task unless the user explicitly asks for a comparison. All four styles are designed to keep readable hierarchy and a safe area around a talking head.
+Use one style per task unless the user explicitly asks for a comparison. All five styles are designed to keep readable hierarchy and a safe area around a talking head.
 
 ## 1. Capsule 胶囊风
 
@@ -30,6 +30,13 @@ Use one style per task unless the user explicitly asks for a comparison. All fou
 - Motion: clean bar slide, accent-line sweep, restrained label fade, small status tick.
 - Practical impact: clearest and least distracting; conveys less visual drama but preserves the most source-video presence.
 
+## 5. Scrapbook 紫色手账剪贴
+
+- Visual language: lavender paper texture, cream torn edges, black brush title strips, white-edged semantic stickers, tape and hand-drawn arrows.
+- Motion: restrained paper slides, sticker pops and staged arrow reveals; stable readable holds.
+- Use actual source video in composites; do not introduce a cartoon presenter unless requested.
+- All five styles can use [unified-background dual windows](unified-dual-window.md). Layout and style are independent choices.
+
 ## Selection prompt
 
 When style is missing, ask:
@@ -40,4 +47,6 @@ When style is missing, ask:
 2. BlockFrame 新粗野主义：粗黑边框、硬阴影、强冲击海报感
 3. Tech Glass / Workflow HUD：科技玻璃、流程节点、AI 产品感
 4. Minimal Bar 信息条：克制、清晰、最大程度保留真人主体
+5. Scrapbook 紫色手账剪贴：紫色纸纹、撕纸标题、白边贴纸和手绘箭头
 ```
+
