@@ -4,6 +4,37 @@
 
 ![Xiage Koubo Video Packaging](assets/banner.svg)
 
+## 新增：统一背景双窗 / Unified-background dual windows
+
+**上方演示知识，下方保留完整竖屏口播，一张连续背景把上下画面连成整体。**
+
+这是五种风格都能使用的新布局：上方按口播语义呈现图形、步骤、流程或重点信息；下方将原始竖屏视频等比缩小，保留人物、原背景和字幕。两窗周围共享同一套底色、纸纹或科技网格，可按内容调整上下比例。
+
+| 剪贴风 · Scrapbook | 科技玻璃 · Tech Glass |
+| --- | --- |
+| ![剪贴风统一背景双窗](assets/dual-window/scrapbook.jpg) | ![科技玻璃统一背景双窗](assets/dual-window/tech-glass.jpg) |
+
+| 胶囊 · Capsule | 新粗野主义 · BlockFrame | 信息条 · Minimal Bar |
+| --- | --- | --- |
+| ![胶囊风统一背景双窗](assets/dual-window/capsule.jpg) | ![新粗野主义统一背景双窗](assets/dual-window/blockframe.jpg) | ![信息条统一背景双窗](assets/dual-window/minimal-bar.jpg) |
+
+以上为已确认视觉方向的 **AI 辅助静态设计参考**，用于比较构图、配色与材质；实际制作使用原始视频，动画另做短段检验。图中建筑为示意插画。点击图片可查看大图。
+
+*One continuous background, an upper demonstration area, and a complete portrait source-video window below. Available in all five styles. These AI-assisted stills illustrate the visual direction; production uses original footage and separately validated animation.*
+
+### 直接这样使用 / Try it
+
+```text
+用夏哥口播Skill，选择剪贴风＋统一背景双窗。
+上方做语义演示，下方完整竖屏原视频等比缩小。
+整张画布共用连续的紫色纸纹背景，保留人物和原字幕。
+先给我真实帧样张和10—20秒动画预览。
+```
+
+把“剪贴风”换成“科技玻璃、胶囊、新粗野主义或信息条”，即可沿用同一套双窗布局。
+
+[双窗制作规范 / Workflow](references/unified-dual-window.md) · [图片说明 / Image notes](assets/dual-window/README.md) · [透明 MOV 排错 / Alpha delivery](references/alpha-delivery.md)
+
 ## 项目说明（中文）
 
 夏哥口播视频包装是一个 Codex Skill，把**口播视频、SRT字幕或脚本**转化成可审核的动效方案、静态预览，以及最终可叠加到剪映等编辑器里的透明底视频。它同时支持竖屏和横屏，不只是生成几张装饰性文字卡。
@@ -86,14 +117,6 @@ The overview below shows the original four styles; Scrapbook is described in the
 ### Minimal Bar
 
 ![Minimal Bar style](assets/style-minimal-bar.png)
-
-## Unified-background dual windows — all five styles
-
-Place semantic demonstrations above a scaled, complete portrait source-video window. One continuous background spans the whole canvas; preserve the original presenter, source background and subtitles. Use cream for Capsule, warm white for BlockFrame, midnight blue for Tech Glass, pale warm gray for Minimal Bar and purple paper for Scrapbook.
-
-See the [dual-window workflow](references/unified-dual-window.md) and [alpha MOV troubleshooting](references/alpha-delivery.md). Validate a 10–20 second animation segment, including a transition, after real-frame layout review. Static design approval does not establish animation quality. Honor existing full-production authorization; after quality complaints, review a repaired short segment first.
-
-Deliver a full composite MP4 with original audio, separate demonstration media, shared background and editable project. Alpha MOV is optional for transparent modules; distinguish decoded alpha validation from actual editor-import testing.
 
 ## Workflow
 

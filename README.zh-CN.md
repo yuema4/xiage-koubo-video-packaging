@@ -4,6 +4,37 @@
 
 ![夏哥口播视频包装](assets/banner.svg)
 
+## 新增：统一背景双窗 / Unified-background dual windows
+
+**上方演示知识，下方保留完整竖屏口播，一张连续背景把上下画面连成整体。**
+
+这是五种风格都能使用的新布局：上方按口播语义呈现图形、步骤、流程或重点信息；下方将原始竖屏视频等比缩小，保留人物、原背景和字幕。两窗周围共享同一套底色、纸纹或科技网格，可按内容调整上下比例。
+
+| 剪贴风 · Scrapbook | 科技玻璃 · Tech Glass |
+| --- | --- |
+| ![剪贴风统一背景双窗](assets/dual-window/scrapbook.jpg) | ![科技玻璃统一背景双窗](assets/dual-window/tech-glass.jpg) |
+
+| 胶囊 · Capsule | 新粗野主义 · BlockFrame | 信息条 · Minimal Bar |
+| --- | --- | --- |
+| ![胶囊风统一背景双窗](assets/dual-window/capsule.jpg) | ![新粗野主义统一背景双窗](assets/dual-window/blockframe.jpg) | ![信息条统一背景双窗](assets/dual-window/minimal-bar.jpg) |
+
+以上为已确认视觉方向的 **AI 辅助静态设计参考**，用于比较构图、配色与材质；实际制作使用原始视频，动画另做短段检验。图中建筑为示意插画。点击图片可查看大图。
+
+*One continuous background, an upper demonstration area, and a complete portrait source-video window below. Available in all five styles. These AI-assisted stills illustrate the visual direction; production uses original footage and separately validated animation.*
+
+### 直接这样使用 / Try it
+
+```text
+用夏哥口播Skill，选择剪贴风＋统一背景双窗。
+上方做语义演示，下方完整竖屏原视频等比缩小。
+整张画布共用连续的紫色纸纹背景，保留人物和原字幕。
+先给我真实帧样张和10—20秒动画预览。
+```
+
+把“剪贴风”换成“科技玻璃、胶囊、新粗野主义或信息条”，即可沿用同一套双窗布局。
+
+[双窗制作规范 / Workflow](references/unified-dual-window.md) · [图片说明 / Image notes](assets/dual-window/README.md) · [透明 MOV 排错 / Alpha delivery](references/alpha-delivery.md)
+
 一个 Codex Skill，把中文脚本、SRT 字幕和真人口播视频，转化成可审核、可执行、可动画化的视频包装系统。
 
 它不只是让 AI 生成几张装饰卡片，而是把整条生产流程固定下来：看懂素材、做语义分割、选择视觉风格、生成静态预览、等待审核，最后再输出 HyperFrames 动画或透明底叠加视频。
@@ -46,22 +77,6 @@
 ### Minimal Bar 信息条风
 
 ![Minimal Bar 信息条风](assets/style-minimal-bar.png)
-
-## 统一背景双窗（五种风格通用）
-
-上方做语义演示，下方放等比缩小的完整竖屏原视频；整张画布共享一个连续背景。保留原视频中的人物、背景和字幕，按实际可读性调整窗口比例。胶囊用奶油底，新粗野主义用暖白，科技玻璃用午夜蓝，信息条用暖浅灰，剪贴风用紫色纸纹。
-
-[双窗制作规范](references/unified-dual-window.md) · [透明MOV与剪映排错](references/alpha-delivery.md)
-
-先语义表与真实帧样张，再检验10—20秒动画短段；静态样张认可不等于动画验收。已授权整片可验证后继续，质量投诉后的重制先确认修复短段。检查蓝色调试框、异常闪动、背景接缝和字幕完整性。
-
-完整双窗交付带原声MP4、独立演示素材、背景源和可编辑工程。透明MOV仅在需要叠加层时提供，分别记录文件Alpha检查与剪映导入实测。
-
-```text
-用夏哥口播Skill，选择剪贴风＋统一背景双窗。
-上方语义演示，下方完整竖屏原视频等比缩小，整体紫色纸纹连续。
-先给真实帧样张和短段动画预览。
-```
 
 ## 工作流
 
